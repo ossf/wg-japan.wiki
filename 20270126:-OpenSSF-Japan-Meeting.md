@@ -52,6 +52,6 @@ T.B.D.
 
 ## コミュニティの紹介/Event introduction
 
-[OpenSSF Japan WG](https://github.com/ossf/wg-japan/)
-[日本とグローバルをつなぐOpenSSF Japan Working Groupの設立](https://www.linuxfoundation.org/ja-jp/news/openssf-japan-working-group-launch)
+* [OpenSSF Japan WG](https://github.com/ossf/wg-japan/)
+* [日本とグローバルをつなぐOpenSSF Japan Working Groupの設立](https://www.linuxfoundation.org/ja-jp/news/openssf-japan-working-group-launch)
 
