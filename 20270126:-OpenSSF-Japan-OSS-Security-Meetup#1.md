@@ -13,7 +13,7 @@ T.B.D.
 
 必要 / Needed
 
-<Link> から登録をお願いします。
+T.B.D. から登録をお願いします。
 
 ## 会場までのアクセス/Access to the venue
 
